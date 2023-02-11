@@ -72,10 +72,12 @@ curl --location --request POST '127.0.0.1:8083/company/' \
 
 
 
-****KAFKA published message:****
-1. {"EventType":"company_created","Payload":{"ID":"0cc444a4-d6d1-4793-95a0-387c911f400f","Name":"com1","Description":"company1 India","Amount":113,"Registered":true,"Type":"NonProfit"},"Time":"2023-02-11T09:53:50.838038+04:00"}
 
-2. "EventType":"company_deleted","Payload":{"ID":"","Name":"com1","Description":"","Amount":0,"Registered":false,"Type":""},"Time":"2023-02-11T10:14:42.063397+04:00"}
+
+****KAFKA published message:****
+1. {"EventType":**"company_created"**,"Payload":{"ID":"0cc444a4-d6d1-4793-95a0-387c911f400f","Name":"com1","Description":"company1 India","Amount":113,"Registered":true,"Type":"NonProfit"},"Time":"2023-02-11T09:53:50.838038+04:00"}
+
+2. "EventType":"**company_deleted",**"Payload":{"ID":"","Name":"com1","Description":"","Amount":0,"Registered":false,"Type":""},"Time":"2023-02-11T10:14:42.063397+04:00"}
 
 
 
